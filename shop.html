@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | BloomCart</title>
+
+    <link rel="icon"
+          href="assets/favicon.svg"
+          type="image/svg+xml">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">B</span>
+                BloomCart
+            </a>
+
+            <button id="menuToggle">☰</button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <a href="cart.html" class="cart-link">
+                Cart (<span id="cartCount">0</span>)
+            </a>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="page-banner">
+
+            <h1>Our Flower Collection</h1>
+
+            <p>Discover your favourite flowers.</p>
+
+        </section>
+
+        <section class="shop-section">
+
+            <div class="shop-toolbar">
+
+                <h2>All Products</h2>
+
+                <select id="sortSelect">
+
+                    <option value="featured">Featured</option>
+
+                    <option value="low">
+                        Price Low to High
+                    </option>
+
+                    <option value="high">
+                        Price High to Low
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="product-grid"
+                 id="shopProducts">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 BloomCart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

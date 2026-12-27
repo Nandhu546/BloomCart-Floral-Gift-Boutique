@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | BloomCart</title>
+
+    <link rel="icon"
+          href="assets/favicon.svg"
+          type="image/svg+xml">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">B</span>
+                BloomCart
+            </a>
+
+            <button id="menuToggle">☰</button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <a href="cart.html" class="cart-link">
+                Cart (<span id="cartCount">0</span>)
+            </a>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="page-banner">
+
+            <h1>Shopping Cart</h1>
+
+            <p>Your selected flower products.</p>
+
+        </section>
+
+        <section class="cart-section">
+
+            <div id="cartItems">
+            </div>
+
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <p>
+                    Subtotal:
+                    <strong id="cartSubtotal">₹0</strong>
+                </p>
+
+                <p>
+                    Delivery:
+                    <strong>Free</strong>
+                </p>
+
+                <h3>
+                    Total:
+                    <span id="cartTotal">₹0</span>
+                </h3>
+
+                <button class="btn"
+                        id="checkoutButton">
+                    Checkout
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 BloomCart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

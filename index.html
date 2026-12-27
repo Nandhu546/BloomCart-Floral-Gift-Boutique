@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BloomCart - flowers and thoughtful gifts for every occasion.">
+    <title>BloomCart | Fresh Flowers & Gifts</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container logo">
+            <a class="brand" href="index.html"><span class="brand-mark logo-icon">B</span> BloomCart</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+            <div class="nav-links" id="navLinks">
+                <a class="active" href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <form class="nav-search" id="searchForm">
+                <input id="searchInput" type="search" placeholder="Search flowers..." aria-label="Search products">
+                <button type="submit" aria-label="Search">⌕</button>
+            </form>
+            <a class="cart-link" href="cart.html">Cart <span class="cart-count" id="cartCount">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-shade"></div>
+            <div class="hero-content container">
+                <p class="eyebrow">A LITTLE HAPPINESS, DELIVERED</p>
+                <h1>Say it beautifully<br>with flowers.</h1>
+                <p class="hero-copy">Thoughtfully arranged blooms and gifts to make every moment memorable.</p>
+                <a class="button button-light" href="shop.html">Explore collection</a>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-heading">
+                <div><p class="eyebrow">SHOP BY MOOD</p><h2>Find your perfect bloom</h2></div>
+                <a class="text-link" href="shop.html">View all products →</a>
+            </div>
+            <div class="category-grid">
+                <a class="category-card" href="shop.html?category=roses"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=900&q=85" alt="Pink roses"><span>Roses</span></a>
+                <a class="category-card" href="shop.html?category=tulips"><img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=85" alt="Colorful tulips"><span>Tulips</span></a>
+                <a class="category-card" href="shop.html?category=bouquets"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=900&q=85" alt="Flower bouquet"><span>Signature bouquets</span></a>
+            </div>
+        </section>
+
+        <section class="section soft-section">
+            <div class="container">
+                <div class="section-heading">
+                    <div><p class="eyebrow">CUSTOMER FAVORITES</p><h2>Made to make them smile</h2></div>
+                    <a class="text-link" href="shop.html">Shop everything →</a>
+                </div>
+                <div class="product-grid" id="featuredProducts"></div>
+            </div>
+        </section>
+
+        <section class="promise-strip container">
+            <div><span>✿</span><strong>Fresh every day</strong><small>Hand-picked seasonal flowers</small></div>
+            <div><span>♡</span><strong>Made with care</strong><small>Arranged by our floral artists</small></div>
+            <div><span>↗</span><strong>Delivered with love</strong><small>Carefully packed for gifting</small></div>
+        </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">B</span> BloomCart</a><p>Flowers for the moments that matter.</p><small>© 2026 BloomCart. Demo e-commerce project.</small></div></footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
